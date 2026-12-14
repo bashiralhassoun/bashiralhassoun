@@ -13,7 +13,7 @@ Currently learning:
 - Python
 - C/C++
 - MATLAB
-- Simulink
+- Arduino
 
 My goal is to pursure graduate studies and contribute to research in semiconductor techology and microelectronics.
 
